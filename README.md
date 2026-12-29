@@ -1,19 +1,22 @@
-# Radar de Creadores · Creator Radar
+<p align="center"><a href="https://alexadarks.github.io/radar-creadores/"><img src="ejemplos/banner-es.png" alt="Radar de Creadores: tus métricas de redes y lo que la gente busca en Google, juntas y explicadas"></a></p>
 
-**[Español](#español) · [English](#english)**
+<h1 align="center">Radar de Creadores · Creator Radar</h1>
 
-Métricas y tendencias por nicho para creadoras y creadores de contenido, en español e inglés.
-*Niche metrics and trends for content creators, in Spanish and English.*
+<p align="center">
+  <a href="https://alexadarks.github.io/radar-creadores/"><img src="https://img.shields.io/badge/Úsalo_ahora-Use_it_now-FF6A6B?style=for-the-badge&labelColor=0B4A4B" alt="Úsalo ahora Use it now"></a>
+  <img src="https://img.shields.io/badge/ES-EN-5CB8F5?style=for-the-badge&labelColor=0B4A4B" alt="ES EN">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-FFB3B3?style=for-the-badge&labelColor=0B4A4B" alt="Licencia MIT"></a>
+</p>
 
-**▶ Úsalo ahora / Use it now: [alexadarks.github.io/radar-creadores](https://alexadarks.github.io/radar-creadores/)**
-
-Creado por / Created by [Alexa Ramírez](https://github.com/alexadarks).
-
-![Radar de Creadores](ejemplos/5-resultado-resumen.png)
+<p align="center"><b><a href="#español">Español</a> · <a href="#english">English</a></b><br>Creado por / Created by <a href="https://github.com/alexadarks">Alexa Ramírez</a></p>
 
 ---
 
 ## Español
+
+Métricas y tendencias por nicho para quienes crean contenido. Cruza tus redes con lo que la gente busca en Google y te muestra qué publicar.
+
+![Cómo funciona](ejemplos/como-funciona-es.png)
 
 ### Dos versiones
 
@@ -57,6 +60,9 @@ Ejemplo con una creadora ficticia, *Cocina sin culpa*, y datos inventados.
 **Métricas de Meta:** crecimiento neto, descubrimiento, tasa de interacción, comparación con el mes anterior y con tus metas.
 ![Resumen](ejemplos/5-resultado-resumen.png)
 
+<details>
+<summary><b>Ver más pantallas</b></summary>
+
 **Google por canal:** blog, Instagram, TikTok y YouTube por separado, y cuánto tráfico manda Google a tus redes.
 ![Google por canal](ejemplos/6-resultado-google-por-canal.png)
 
@@ -68,6 +74,8 @@ Ejemplo con una creadora ficticia, *Cocina sin culpa*, y datos inventados.
 
 **Tendencias:** búsquedas en alza, pilares en el tiempo, Google Trends y tendencias del nicho con ideas en tu voz.
 ![Tendencias](ejemplos/9-resultado-tendencias.png)
+
+</details>
 
 ### Qué capturas subir
 Imágenes de referencia con **datos ficticios**:
@@ -87,6 +95,12 @@ Imágenes de referencia con **datos ficticios**:
 ---
 
 ## English
+
+![Creator Radar](ejemplos/banner-en.png)
+
+Metrics and trends by niche for content creators. It crosses your social accounts with what people search on Google and shows you what to post.
+
+![How it works](ejemplos/como-funciona-en.png)
 
 ### Two versions
 
